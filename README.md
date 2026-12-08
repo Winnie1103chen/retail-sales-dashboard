@@ -85,7 +85,7 @@ A dedicated **Date Table** was created to support time-based analysis and improv
 
 ## Data Source
 
-Train Dataset (public sample dataset)
+Sample-Superstore.csv Dataset (public sample dataset)
 
 ---
 
