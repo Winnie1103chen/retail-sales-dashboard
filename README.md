@@ -10,6 +10,9 @@ This project analyzes retail sales performance using Power BI to identify sales 
 - Excel / CSV
 
 ## Dashboard Pages
+<img width="624" height="347" alt="Executive Overview" src="https://github.com/user-attachments/assets/e52809ec-a29a-4aea-91cc-0839bf1aa8e7" />
+<img width="624" height="276" alt="Product Insights" src="https://github.com/user-attachments/assets/4501bd4f-d3d6-4a3e-9cf8-6cdd8fb3075a" />
+
 
 ### Executive Overview
 - Total Sales KPI
@@ -23,10 +26,9 @@ This project analyzes retail sales performance using Power BI to identify sales 
 - Customer Segment Analysis
 
 ## Key Insights
-
 - West region generated the highest revenue contribution.
 - Consumer segment contributed 50.76% of total sales.
 - Identified top-performing products and sub-categories.
 
 ## Data Source
-Sample Superstore retail dataset.
+train retail dataset.
