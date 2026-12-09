@@ -10,12 +10,12 @@ This project analyzes retail sales data using **Power BI** to identify sales tre
 
 ### Executive Overview
 
-<img width="1000"  alt="Executive Overview" src="https://github.com/user-attachments/assets/66ed62ee-3110-4e89-81cd-6c96a8dc5167" />
+<img width="2065" height="1142" alt="Executive Overview" src="https://github.com/user-attachments/assets/09c888fd-eaca-4499-93e7-d95949c40672" />
 
 
 ### Product Insights
 
-<img width="1000"  alt="Product Insights" src="https://github.com/user-attachments/assets/3b888ee5-db8e-4c4c-a240-f4da92c1384d" />
+<img width="2082" height="927" alt="Product Insights" src="https://github.com/user-attachments/assets/4f58cce6-40b2-408e-9d5f-32d99dcd88fa" />
 
 ---
 
