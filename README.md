@@ -31,7 +31,7 @@ This dashboard answers several business questions, including:
 
 ---
 
-## 🏗 Data Model
+## Data Model
 
 A star schema approach was used to organize sales data:
 
@@ -43,6 +43,8 @@ Dimension Tables:
 - Customer
 - Product
 - Region
+  
+---
 
 ## Tools Used
 
