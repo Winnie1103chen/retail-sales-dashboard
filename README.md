@@ -31,6 +31,19 @@ This dashboard answers several business questions, including:
 
 ---
 
+## 🏗 Data Model
+
+A star schema approach was used to organize sales data:
+
+Fact Table:
+- Sales Transactions
+
+Dimension Tables:
+- Date
+- Customer
+- Product
+- Region
+
 ## Tools Used
 
 - Power BI
